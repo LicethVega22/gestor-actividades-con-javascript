@@ -118,7 +118,7 @@ li{
     font-style: italic;
 }
 
-/Estilos del footer/
+/*Estilos del footer*/
 .footer{
 background: linear-gradient(135deg, #1e293b, #0f172a);
     color: #ffffff;
